@@ -1,7 +1,7 @@
 # 한국인은 왜 힐링 게임에서도 열심히 살까?
 
 탐색적데이터분석 · 3조 물음표  
-고석균 · 손채영 · 이동규
+[고석균 (20243830)](https://github.com/Seokgy/animal-crossing-eda-final) · [손채영 (20243833)](https://github.com/young3793/animal-crossing-eda-final) · [이동규 (20243831)](https://github.com/ldk111903-sudo/animal-crossing-eda-final)
 
 [논문 원문과 분야별 참고자료](References/README.md)
 

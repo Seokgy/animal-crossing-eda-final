@@ -92,8 +92,18 @@ def main():
     parser.add_argument('--background',type=Path,help='Optional standard T1, never included in PNG')
     a=parser.parse_args()
     source=a.source.resolve() if a.source else None
+    if source and (source/'_private/data/raw/acnh/art.json').is_file() and not (source/'data/raw/acnh/art.json').is_file():
+        source=source/'_private'
     if not (source or a.download):
         parser.error('Provide --source or --download')
+    # Only carry across the three verified group-level templates when available.
+    manifest=ROOT/'enhancements/neuroscience/references/templates.csv'
+    if source and manifest.is_file() and (source/'atlas').is_dir():
+        for row in pd.read_csv(manifest).itertuples():
+            if row.file in {'aal.tgz','mni.nii.gz','seed-VS_thr5.nii.gz'}:
+                path=source/'atlas'/row.file
+                if path.is_file():
+                    put(LOCAL/'atlas'/row.file,checked(path.read_bytes(),row.sha256,row.file))
     cache={}
     for k,digest in M['hashes'].items():
         path=LOCAL/k
@@ -102,6 +112,8 @@ def main():
             data=path.read_bytes()
         elif original and original.is_file():
             data=original.read_bytes()
+        elif k=='data/raw/brain/map_790566.nii.gz' and (ROOT/'data/neuroscience/map_790566.nii.gz').is_file():
+            data=(ROOT/'data/neuroscience/map_790566.nii.gz').read_bytes()
         elif a.download and k.endswith('/turnips.csv'):
             rda=LOCAL/'miller/turnips.rda'
             data=rda.read_bytes() if rda.exists() else fetch(GIT+'svmiller/stevedata/master/data/turnips.rda')
@@ -117,7 +129,7 @@ def main():
             except Exception as exc:
                 raise RuntimeError(f'Official download unavailable for {Path(k).name}. Supply the verified file under --source as in README.') from exc
         else:
-            raise FileNotFoundError(k)
+            raise FileNotFoundError(f'{k} missing. See README for --source or --download. For the public subset use python run_public.py.')
         if k.endswith('/turnips.csv') and (LOCAL/'miller/turnips.rda').exists():
             rda=LOCAL/'miller/turnips.rda'
             checked(rda.read_bytes(),M['rda'],'Miller')

@@ -1,0 +1,221 @@
+{
+ "acanthostega": {
+  "sell-price": 2000
+ },
+ "amber": {
+  "sell-price": 1200
+ },
+ "ammonite": {
+  "sell-price": 1100
+ },
+ "ankylo_skull": {
+  "sell-price": 3500
+ },
+ "ankylo_tail": {
+  "sell-price": 2500
+ },
+ "ankylo_torso": {
+  "sell-price": 3000
+ },
+ "anomalocaris": {
+  "sell-price": 2000
+ },
+ "archaeopteryx": {
+  "sell-price": 1300
+ },
+ "archelon_skull": {
+  "sell-price": 4000
+ },
+ "archelon_tail": {
+  "sell-price": 3500
+ },
+ "australopith": {
+  "sell-price": 1100
+ },
+ "brachio_chest": {
+  "sell-price": 5500
+ },
+ "brachio_pelvis": {
+  "sell-price": 5000
+ },
+ "brachio_skull": {
+  "sell-price": 6000
+ },
+ "brachio_tail": {
+  "sell-price": 5500
+ },
+ "coprolite": {
+  "sell-price": 1100
+ },
+ "deinony_tail": {
+  "sell-price": 2500
+ },
+ "deinony_torso": {
+  "sell-price": 3000
+ },
+ "dimetrodon_skull": {
+  "sell-price": 5500
+ },
+ "dimetrodon_torso": {
+  "sell-price": 5000
+ },
+ "dinosaur_track": {
+  "sell-price": 1000
+ },
+ "diplo_chest": {
+  "sell-price": 4000
+ },
+ "diplo_neck": {
+  "sell-price": 4500
+ },
+ "diplo_pelvis": {
+  "sell-price": 4500
+ },
+ "diplo_skull": {
+  "sell-price": 5000
+ },
+ "diplo_tail": {
+  "sell-price": 5000
+ },
+ "diplo_tail_tip": {
+  "sell-price": 4000
+ },
+ "dunkleosteus": {
+  "sell-price": 3500
+ },
+ "eusthenopteron": {
+  "sell-price": 2000
+ },
+ "iguanodon_skull": {
+  "sell-price": 4000
+ },
+ "iguanodon_tail": {
+  "sell-price": 3000
+ },
+ "iguanodon_torso": {
+  "sell-price": 3500
+ },
+ "juramaia": {
+  "sell-price": 1500
+ },
+ "left_megalo_side": {
+  "sell-price": 4000
+ },
+ "left_ptera_wing": {
+  "sell-price": 4500
+ },
+ "left_quetzal_wing": {
+  "sell-price": 5000
+ },
+ "mammoth_skull": {
+  "sell-price": 3000
+ },
+ "mammoth_torso": {
+  "sell-price": 2500
+ },
+ "megacero_skull": {
+  "sell-price": 4500
+ },
+ "megacero_tail": {
+  "sell-price": 3000
+ },
+ "megacero_torso": {
+  "sell-price": 3500
+ },
+ "myllokunmingia": {
+  "sell-price": 1500
+ },
+ "ophthalmo_skull": {
+  "sell-price": 2500
+ },
+ "ophthalmo_torso": {
+  "sell-price": 2000
+ },
+ "pachy_skull": {
+  "sell-price": 4000
+ },
+ "pachy_tail": {
+  "sell-price": 3500
+ },
+ "parasaur_skull": {
+  "sell-price": 3500
+ },
+ "parasaur_tail": {
+  "sell-price": 2500
+ },
+ "parasaur_torso": {
+  "sell-price": 3000
+ },
+ "plesio_skull": {
+  "sell-price": 4000
+ },
+ "plesio_tail": {
+  "sell-price": 4500
+ },
+ "plesio_torso": {
+  "sell-price": 4500
+ },
+ "ptera_body": {
+  "sell-price": 4000
+ },
+ "quetzal_torso": {
+  "sell-price": 4500
+ },
+ "right_megalo_side": {
+  "sell-price": 5500
+ },
+ "right_ptera_wing": {
+  "sell-price": 4500
+ },
+ "right_quetzal_wing": {
+  "sell-price": 5000
+ },
+ "sabertooth_skull": {
+  "sell-price": 2500
+ },
+ "sabertooth_tail": {
+  "sell-price": 2000
+ },
+ "shark-tooth_pattern": {
+  "sell-price": 1000
+ },
+ "spino_skull": {
+  "sell-price": 4000
+ },
+ "spino_tail": {
+  "sell-price": 2500
+ },
+ "spino_torso": {
+  "sell-price": 3000
+ },
+ "stego_skull": {
+  "sell-price": 5000
+ },
+ "stego_tail": {
+  "sell-price": 4000
+ },
+ "stego_torso": {
+  "sell-price": 4500
+ },
+ "trex_skull": {
+  "sell-price": 6000
+ },
+ "trex_tail": {
+  "sell-price": 5000
+ },
+ "trex_torso": {
+  "sell-price": 5500
+ },
+ "tricera_skull": {
+  "sell-price": 5500
+ },
+ "tricera_tail": {
+  "sell-price": 4500
+ },
+ "tricera_torso": {
+  "sell-price": 5000
+ },
+ "trilobite": {
+  "sell-price": 1300
+ }
+}

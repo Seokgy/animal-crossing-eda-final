@@ -14,11 +14,19 @@
 
 ### 공개본만 있을 때
 
-아래 검사는 Python 표준 라이브러리로 공개 명세 50개 파일의 해시를 확인한다. 분석을 실행하지 않는다.
+아래 검사는 Python 표준 라이브러리로 공개 명세 58개 파일의 해시를 확인한다. 분석을 실행하지 않는다.
 
 ~~~powershell
 python data/verify_data.py
 ~~~
+
+아래 환경 설치 후에는 공개 데이터로 다음 명령을 실행할 수 있다.
+
+~~~powershell
+.\.venv\Scripts\python.exe run_public.py
+~~~
+
+[공개 분석](run_public.py)은 원래 code/run_local.py 중 입력이 공개된 부분을 같은 계산식으로 실행한다. 입력 17개만 해시로 검사한다. 가격·희귀도, 대출 누적액, 국가별 공표 지표, 집단 통계지도 최대점과 복셀 수 등을 다시 계산한다. 출력은 `_private/public_rerun/` 아래 CSV 12개, PNG 13개, metrics.json이다. 이전 결과표·그림과 개인 자료를 읽지 않는다. 무 시세 모의 계산·개인 설문·접속 로그·미래 보상 회귀·개별 RT/ROI 연결과 뇌 아틀라스 처리는 아래 전체 경로에 해당한다.
 
 제출본에는 집단 지도 원본, 공표 입력표, 게임 가격 필드, 집계표와 그림이 있다. [단계별 공개 범위](data/README.md)를 참고한다. 환경 설치 후 python enhancements/collect.py는 저장된 기본 결과와 보완 표만 읽어 157행과 등록표를 다시 조립할 수 있다. 이 명령은 결과 CSV를 다시 쓰며 원자료 통계 검산을 대체하지 않는다.
 
@@ -33,6 +41,8 @@ requirements.txt는 기본 의존성, requirements-lock.txt는 기존 Windows �
 
 ### 실제 사용 입력 복원
 
+전체 실행은 새로 압축을 푼 **실습 사본**에서 진행한다. 원본 폴더는 읽기 전용 입력으로 사용한다. 기존 파일과 해시가 다르면 진행을 중지한다. 제출본 자체에서 전체 분석을 실행하면 저장된 그림·표가 갱신될 수 있다.
+
 허가받은 원본 트리가 있을 때 예시 경로를 교체한다. 기존 15개 입력은 [inputs.json](code/inputs.json)의 hashes에 있는 상대경로와 일치해야 한다. 목적지는 _private/다. 공개 data/를 원본 트리로 지정하면 안 된다.
 
 ~~~powershell
@@ -46,7 +56,7 @@ requirements.txt는 기본 의존성, requirements-lock.txt는 기존 Windows �
 .\.venv\Scripts\python.exe code/restore_inputs.py --download
 ~~~
 
-- 아이템 8개 JSON, 무 시세, 640명 개인 설문, 옥스퍼드 로그와 RDS, 61개국 개별 응답, 저자 ROI 표와 지도, OpenNeuro 두 과제 이벤트 118개가 기본 입력이다. 대출·논문 집계·영상 기록과 변수표는 reference/에서 읽는다.
+- 실제 원자료 폴더 또는 그 상위에 있는 Reward-EDA 폴더를 --source로 지정한다. 원본에 atlas/가 있으면 명세의 세 파일을 검증해 함께 복원한다. 집단 지도 누락 시 제출된 동일 해시 지도도 사용한다. 아이템 8개 JSON, 무 시세, 640명 개인 설문, 옥스퍼드 로그와 RDS, 61개국 개별 응답, 저자 ROI 표와 지도, OpenNeuro 두 과제 이벤트 118개가 기본 입력이다. 대출·논문 집계·영상 기록과 변수표는 reference/에서 읽는다.
 - [옥스퍼드 배포본](https://osf.io/fev95/)의 formr.rds와 telem_data (since Sep 2020).txt는 원자료다. [제출용 옥스퍼드 표](data/oxford/)는 전처리 후 요약이다. 기존 OSF 및 NeuroVault 직접 다운로드에 실패한 사례가 있다. 복원 중 해시 오류가 나면 확인된 판본으로 교체한다.
 - 새 지도에 필요한 [세 참조 파일](enhancements/neuroscience/references/templates.csv)은 _private/atlas/에 지정 파일명으로 둔다. 파일이 없으면 maps.py가 HTTPS 요청과 해시 검사를 수행한다. GIN 초도 자료의 인증서 확인에 제약이 있어 기관 제공본을 확인해야 한다. 개인 MRI·건강표는 입력에 필요하지 않다.
 

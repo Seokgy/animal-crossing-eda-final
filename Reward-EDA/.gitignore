@@ -124,3 +124,13 @@ __pycache__/
 !/data/society/svo_published_counts.csv
 !/data/verify_data.py
 !/data/video/video.csv
+!/run_public.py
+!/data/game_economy/acnh/
+!/data/game_economy/acnh/art.json
+!/data/game_economy/acnh/bugs.json
+!/data/game_economy/acnh/fish.json
+!/data/game_economy/acnh/fossils.json
+!/data/game_economy/acnh/houseware.json
+!/data/game_economy/acnh/misc.json
+!/data/game_economy/acnh/sea.json
+!/data/game_economy/acnh/wallmounted.json

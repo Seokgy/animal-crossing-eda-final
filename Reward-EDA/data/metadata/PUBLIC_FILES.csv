@@ -49,3 +49,11 @@ A1+A2+A3,data/neuroscience/anatomy.csv,C,기존 집계표,8,592,128447b3b3afedf4
 N3+A1+A2+A3,data/neuroscience/geometry.json,C,기존 집계표,1,5654,2eb8278153807ea558a4799bb89b37bbe4a56fc819b60e349df84b63f829f82b
 A1+A2+A3,data/metadata/templates.csv,D,공식 위치와 검증 해시,3,605,d23517a83bf0d843438ae3b51266249ba6a738642f3a0e702e12238a4b6e63e0
 ALL,data/processed/FINAL_VERIFIED_RESULTS.csv,C,최종 지표 157행,157,92971,1093f83d0ba66acb2c851b6347f18682ef5642d015a9f8ff958a715de3ab2223
+G1,data/game_economy/acnh/art.json,B,ACNHAPI 선택 필드 · 품목 변형,43,2047,f20fe6b467b3003b255e5dba22fe70e58b00a471493d36bdfff4da1ce0af8dd6
+G1,data/game_economy/acnh/bugs.json,B,ACNHAPI 선택 필드 · 품목 변형,80,7328,4da596af663c244faee5dc674e097b1bfcadbd1fa7c3ca1c3b54cee6d69fdbbe
+G1,data/game_economy/acnh/fish.json,B,ACNHAPI 선택 필드 · 품목 변형,80,7113,14557ab07bd47ee318a91615860cf90e5ce28bdd69c745e3f9ae8822df33ab75
+G1,data/game_economy/acnh/fossils.json,B,ACNHAPI 선택 필드 · 품목 변형,73,3261,2469d3c8ea2485fc64f7ea8319a23458602771bf2d77abf0f3c5350de5497e64
+G1,data/game_economy/acnh/houseware.json,B,ACNHAPI 선택 필드 · 품목 변형,3407,118069,d960d5fa08324df541ee3e0d3ea10cffee6d2ffa273ae716eda8ae5f71138d92
+G1,data/game_economy/acnh/misc.json,B,ACNHAPI 선택 필드 · 품목 변형,1407,53056,9deaaadb1bf09c97dbd4c9d640894cdca81d576023fa33f265914a02b0c666bf
+G1,data/game_economy/acnh/sea.json,B,ACNHAPI 선택 필드 · 품목 변형,40,1735,00049428b648bc0dd9a9d35c72c6abc9d46bbb80ae2bc16632feda50c040161e
+G1,data/game_economy/acnh/wallmounted.json,B,ACNHAPI 선택 필드 · 품목 변형,475,17949,b46257c09f72b6421c8ba84edf6685167669aba9569aa451c1382f117dec3cf7

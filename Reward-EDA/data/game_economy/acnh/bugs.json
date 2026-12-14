@@ -1,0 +1,482 @@
+{
+ "common_butterfly": {
+  "sell-price": 160,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "yellow_butterfly": {
+  "sell-price": 160,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "tiger_butterfly": {
+  "sell-price": 240,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "peacock_butterfly": {
+  "sell-price": 2500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "common_bluebottle": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "paper_kite_butterfly": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "great_purple_emperor": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "monarch_butterfly": {
+  "sell-price": 140,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "emperor_butterfly": {
+  "sell-price": 4000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "agrias_butterfly": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "rajah_brookes_birdwing": {
+  "sell-price": 2500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "queen_alexandras_birdwing": {
+  "sell-price": 4000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "moth": {
+  "sell-price": 130,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "atlas_moth": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "madagascan_sunset_moth": {
+  "sell-price": 2500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "long_locust": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "migratory_locust": {
+  "sell-price": 600,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "rice_grasshopper": {
+  "sell-price": 400,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "grasshopper": {
+  "sell-price": 160,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "cricket": {
+  "sell-price": 130,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "bell_cricket": {
+  "sell-price": 430,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "mantis": {
+  "sell-price": 430,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "orchid_mantis": {
+  "sell-price": 2400,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "honeybee": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "wasp": {
+  "sell-price": 2500,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "brown_cicada": {
+  "sell-price": 250,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "robust_cicada": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "giant_cicada": {
+  "sell-price": 500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "walker_cicada": {
+  "sell-price": 400,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "evening_cicada": {
+  "sell-price": 550,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "cicada_shell": {
+  "sell-price": 10,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "red_dragonfly": {
+  "sell-price": 180,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "darner_dragonfly": {
+  "sell-price": 230,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "banded_dragonfly": {
+  "sell-price": 4500,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "damselfly": {
+  "sell-price": 500,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "firefly": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "mole_cricket": {
+  "sell-price": 500,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "pondskater": {
+  "sell-price": 130,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "diving_beetle": {
+  "sell-price": 800,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "giant_water_bug": {
+  "sell-price": 2000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "stinkbug": {
+  "sell-price": 120,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "man-faced_stink_bug": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "ladybug": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "tiger_beetle": {
+  "sell-price": 1500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "jewel_beetle": {
+  "sell-price": 2400,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "violin_beetle": {
+  "sell-price": 450,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "citrus_long-horned_beetle": {
+  "sell-price": 350,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "rosalia_batesi_beetle": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "blue_weevil_beetle": {
+  "sell-price": 800,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "dung_beetle": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "earth-boring_dung_beetle": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "scarab_beetle": {
+  "sell-price": 10000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "drone_beetle": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "goliath_beetle": {
+  "sell-price": 8000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "saw_stag": {
+  "sell-price": 2000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "miyama_stag": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "giant_stag": {
+  "sell-price": 10000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "rainbow_stag": {
+  "sell-price": 6000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "cyclommatus_stag": {
+  "sell-price": 8000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "golden_stag": {
+  "sell-price": 12000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "giraffe_stag": {
+  "sell-price": 12000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "horned_dynastid": {
+  "sell-price": 1350,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "horned_atlas": {
+  "sell-price": 8000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "horned_elephant": {
+  "sell-price": 8000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "horned_hercules": {
+  "sell-price": 12000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "walking_stick": {
+  "sell-price": 600,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "walking_leaf": {
+  "sell-price": 600,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "bagworm": {
+  "sell-price": 600,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "ant": {
+  "sell-price": 80,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "hermit_crab": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "wharf_roach": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "fly": {
+  "sell-price": 60,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "mosquito": {
+  "sell-price": 130,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "flea": {
+  "sell-price": 70,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "snail": {
+  "sell-price": 250,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "pill_bug": {
+  "sell-price": 250,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "centipede": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "spider": {
+  "sell-price": 480,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "tarantula": {
+  "sell-price": 8000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "scorpion": {
+  "sell-price": 8000,
+  "availability": {
+   "rarity": "Common"
+  }
+ }
+}

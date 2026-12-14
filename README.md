@@ -47,7 +47,7 @@
 
 Reward-EDA 아래 [code](Reward-EDA/code/)는 기본 분석, [data](Reward-EDA/data/)는 제출 자료, [reference](Reward-EDA/reference/)는 기존 입력표, [graphs](Reward-EDA/graphs/)는 기본 그림, [enhancements](Reward-EDA/enhancements/)는 보완 코드·표·그림이다.
 
-Python 3.12에서 Reward-EDA로 이동한 뒤 `python data/verify_data.py`로 제출 자료를 확인한다. 전체 분석은 [설치와 원자료 복원 절차](Reward-EDA/README.md)를 마친 후 `python enhancements/run_enhancements.py --all`로 실행한다. 공개 파일만으로 개인별 분석을 재현할 수 없다.
+Python 3.12에서 Reward-EDA로 이동한 뒤 `python data/verify_data.py`로 제출 자료를 확인한다. [환경 설치](Reward-EDA/README.md) 후 `python run_public.py`는 공개 입력에서 아이템 가격·대출·집단 뇌지도·공표 통계를 직접 계산한다. 전체 분석은 [설치와 원자료 복원 절차](Reward-EDA/README.md)를 마친 후 `python enhancements/run_enhancements.py --all`로 실행한다. 공개 파일만으로 개인별 분석을 재현할 수 없다.
 
 ## 참고문헌
 

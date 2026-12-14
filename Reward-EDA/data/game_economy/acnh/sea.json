@@ -1,0 +1,122 @@
+{
+ "seaweed": {
+  "sell-price": 600
+ },
+ "sea_grapes": {
+  "sell-price": 900
+ },
+ "sea_cucumber": {
+  "sell-price": 500
+ },
+ "sea_pig": {
+  "sell-price": 10000
+ },
+ "sea_star": {
+  "sell-price": 500
+ },
+ "sea_urchin": {
+  "sell-price": 1700
+ },
+ "slate_pencil_urchin": {
+  "sell-price": 2000
+ },
+ "sea_anemone": {
+  "sell-price": 500
+ },
+ "moon_jellyfish": {
+  "sell-price": 600
+ },
+ "sea_slug": {
+  "sell-price": 600
+ },
+ "pearl_oyster": {
+  "sell-price": 2800
+ },
+ "mussel": {
+  "sell-price": 1500
+ },
+ "oyster": {
+  "sell-price": 1100
+ },
+ "scallop": {
+  "sell-price": 1200
+ },
+ "whelk": {
+  "sell-price": 1000
+ },
+ "turban_shell": {
+  "sell-price": 1000
+ },
+ "abalone": {
+  "sell-price": 2000
+ },
+ "gigas_giant_clam": {
+  "sell-price": 15000
+ },
+ "chambered_nautilus": {
+  "sell-price": 1800
+ },
+ "octopus": {
+  "sell-price": 1200
+ },
+ "umbrella_octopus": {
+  "sell-price": 6000
+ },
+ "vampire_squid": {
+  "sell-price": 10000
+ },
+ "firefly_squid": {
+  "sell-price": 1400
+ },
+ "gazami_crab": {
+  "sell-price": 2200
+ },
+ "dungeness_crab": {
+  "sell-price": 1900
+ },
+ "snow_crab": {
+  "sell-price": 6000
+ },
+ "red_king_crab": {
+  "sell-price": 8000
+ },
+ "acorn_barnacle": {
+  "sell-price": 600
+ },
+ "spider_crab": {
+  "sell-price": 12000
+ },
+ "tiger_prawn": {
+  "sell-price": 3000
+ },
+ "sweet_shrimp": {
+  "sell-price": 1400
+ },
+ "mantis_shrimp": {
+  "sell-price": 2500
+ },
+ "spiny_lobster": {
+  "sell-price": 5000
+ },
+ "lobster": {
+  "sell-price": 4500
+ },
+ "giant_isopod": {
+  "sell-price": 12000
+ },
+ "horseshoe_crab": {
+  "sell-price": 2500
+ },
+ "sea_pineapple": {
+  "sell-price": 1500
+ },
+ "spotted_garden_eel": {
+  "sell-price": 1100
+ },
+ "flatworm": {
+  "sell-price": 700
+ },
+ "venus_flower_basket": {
+  "sell-price": 5000
+ }
+}

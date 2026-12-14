@@ -5,6 +5,12 @@
 - [자료별 등록표](DATA_REGISTRY.csv)에는 출처, 원래 입력 파일, 표본, 변수, 코드, 결과표, 그림, 이용 조건과 복원 방법이 있다. X2와 Y1은 미사용 자료다. V1은 팀이 남긴 4편 10시점의 링크만 검증했다.
 - [공개 파일 명세](metadata/PUBLIC_FILES.csv)에서 각 파일의 생성 단계와 행 수, SHA-256을 확인한다. [최종 157행](processed/FINAL_VERIFIED_RESULTS.csv)은 기존 분석 결과와 동일하다. 56개 그림은 [그림 목록](../enhancements/documentation/FIGURE_CATALOG.csv)에 있다. 데이터 ZIP만 받은 경우 코드와 그림 경로는 통합 프로젝트에서 열린다.
 
+## 입력과 산출물
+
+- [공개 분석](../run_public.py)은 [가격 입력 JSON 8개](game_economy/acnh/), game_economy/loans.csv의 단계별 금액, game_behavior의 Nishimura·ESA, cultural_neuroscience의 Kang, society의 공표 입력 3개, neuroscience의 NeuroVault 원본 집단 지도와 메타데이터를 이용한다. 입력의 관측 단위와 변수는 [등록표](DATA_REGISTRY.csv)의 G1·G3·C1·C2·N4·P1~P3·N3을 참조한다.
+- G1은 Alexis Lours의 [ACNHAPI 원본 판본](https://github.com/alexislours/ACNHAPI/tree/6df0d7318a97ab8d0e4a5646bff57180fde1eec5)에서 품목 키와 변형별 가격·희귀도만 추린 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 가공 입력이다. price는 sell-price로 통일했다. 관측 단위는 품목 변형이며 8개 파일별 행 수와 해시는 [명세](metadata/PUBLIC_FILES.csv)에서 확인한다. 이 파일을 전체 원본 해시가 필요한 _private/data/raw/acnh에 넣지 않는다.
+- 전체 분석의 실제 입력 위치는 [복원 명세](../code/inputs.json)와 [참조 영상 명세](../enhancements/neuroscience/references/templates.csv)를 따른다. 개인별 자료는 허용된 환경에서만 [복원](../README.md)한다. processed/01_game_items.csv는 품목당 한 행인 가공표, processed/FINAL_VERIFIED_RESULTS.csv는 검산용 결과표다. 두 파일 모두 공개 재계산의 입력에서 제외된다.
+
 ## 어떤 파일을 이용했나
 
 |폴더|분석 입력과 제공 범위|
@@ -22,7 +28,7 @@
 
 ## 원자료 복원과 무결성 확인
 
-1. 프로젝트의 Reward-EDA에서 'python data/verify_data.py'를 실행하면 인터넷과 분석 실행 없이 제출 파일 50개를 검사한다. 'python data/verify_data.py --install-map'은 포함된 집단 지도만 기존 로컬 위치에 복사하며 기존 파일을 덮어쓰지 않는다.
+1. 프로젝트의 Reward-EDA에서 'python data/verify_data.py'를 실행하면 인터넷과 분석 실행 없이 제출 파일 58개를 검사한다. 'python data/verify_data.py --install-map'은 포함된 집단 지도만 기존 로컬 위치에 복사하며 기존 파일을 덮어쓰지 않는다.
 2. 원자료가 있는 경우 기존 환경에서 'python code/restore_inputs.py --source "원본 Reward-EDA 디렉터리"'로 복원한다. 입력 경로는 _private/를 뺀 상대경로이며 실제 복원 위치는 _private/ 아래다. code/inputs.json에 15개 파일과 이벤트 묶음, 참조표의 해시가 있다. reference/와 enhancements/의 기존 경로를 바꾸지 않았다.
 3. 없는 입력은 배포 조건을 확인하고 'python code/restore_inputs.py --download'로 공식 경로를 이용할 수 있다. 네트워크 전체 복원은 미검증이다. [옥스퍼드 저자 문서](https://digital-wellbeing.github.io/gametime/)의 [noa.zip](https://osf.io/fev95/)에서 formr.rds와 telem_data (since Sep 2020).txt를 확인한다. 파일 수령이 막히면 출처에서 직접 허가를 받아 해당 버전으로 배치한다.
 4. [표준 영상 3종](metadata/templates.csv)은 file 열에 맞게 _private/atlas/에 놓는다. 초기 GIN 파일의 기관 인증서 검증에 제약이 있었으므로 해시 일치만으로 발급 주체를 보증하지 않는다. 건강표·개별 구조영상은 복원할 필요가 없다. 개인 자료를 공유 폴더에 넣지 않는다.

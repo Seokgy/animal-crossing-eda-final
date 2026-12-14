@@ -1,0 +1,482 @@
+{
+ "bitterling": {
+  "sell-price": 900,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "pale_chub": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "crucian_carp": {
+  "sell-price": 160,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "dace": {
+  "sell-price": 240,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "carp": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "koi": {
+  "sell-price": 4000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "goldfish": {
+  "sell-price": 1300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "pop-eyed_goldfish": {
+  "sell-price": 1300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "ranchu_goldfish": {
+  "sell-price": 4500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "killifish": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "crawfish": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "soft-shelled_turtle": {
+  "sell-price": 3750,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "snapping_turtle": {
+  "sell-price": 5000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "tadpole": {
+  "sell-price": 100,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "frog": {
+  "sell-price": 120,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "freshwater_goby": {
+  "sell-price": 400,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "loach": {
+  "sell-price": 400,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "catfish": {
+  "sell-price": 800,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "giant_snakehead": {
+  "sell-price": 5500,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "bluegill": {
+  "sell-price": 180,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "yellow_perch": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "black_bass": {
+  "sell-price": 400,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "tilapia": {
+  "sell-price": 800,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "pike": {
+  "sell-price": 1800,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "pond_smelt": {
+  "sell-price": 400,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "sweetfish": {
+  "sell-price": 900,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "cherry_salmon": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "char": {
+  "sell-price": 3800,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "golden_trout": {
+  "sell-price": 15000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "stringfish": {
+  "sell-price": 15000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "salmon": {
+  "sell-price": 700,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "king_salmon": {
+  "sell-price": 1800,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "mitten_crab": {
+  "sell-price": 2000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "guppy": {
+  "sell-price": 1300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "nibble_fish": {
+  "sell-price": 1500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "angelfish": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "betta": {
+  "sell-price": 2500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "neon_tetra": {
+  "sell-price": 500,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "rainbowfish": {
+  "sell-price": 800,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "piranha": {
+  "sell-price": 2500,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "arowana": {
+  "sell-price": 10000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "dorado": {
+  "sell-price": 15000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "gar": {
+  "sell-price": 6000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "arapaima": {
+  "sell-price": 10000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "saddled_bichir": {
+  "sell-price": 4000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "sturgeon": {
+  "sell-price": 10000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "sea_butterfly": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "sea_horse": {
+  "sell-price": 1100,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "clownfish": {
+  "sell-price": 650,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "surgeonfish": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "butterfly_fish": {
+  "sell-price": 1000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "napoleonfish": {
+  "sell-price": 10000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "zebra_turkeyfish": {
+  "sell-price": 500,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "blowfish": {
+  "sell-price": 5000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "puffer_fish": {
+  "sell-price": 250,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "anchovy": {
+  "sell-price": 200,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "horse_mackerel": {
+  "sell-price": 150,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "barred_knifejaw": {
+  "sell-price": 5000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "sea_bass": {
+  "sell-price": 400,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "red_snapper": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "dab": {
+  "sell-price": 300,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "olive_flounder": {
+  "sell-price": 800,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "squid": {
+  "sell-price": 500,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "moray_eel": {
+  "sell-price": 2000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "ribbon_eel": {
+  "sell-price": 600,
+  "availability": {
+   "rarity": "Common"
+  }
+ },
+ "tuna": {
+  "sell-price": 7000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "blue_marlin": {
+  "sell-price": 10000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "giant_trevally": {
+  "sell-price": 4500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "mahi-mahi": {
+  "sell-price": 6000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "ocean_sunfish": {
+  "sell-price": 4000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "ray": {
+  "sell-price": 3000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "saw_shark": {
+  "sell-price": 12000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "hammerhead_shark": {
+  "sell-price": 8000,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "great_white_shark": {
+  "sell-price": 15000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "whale_shark": {
+  "sell-price": 13000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "suckerfish": {
+  "sell-price": 1500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "football_fish": {
+  "sell-price": 2500,
+  "availability": {
+   "rarity": "Uncommon"
+  }
+ },
+ "oarfish": {
+  "sell-price": 9000,
+  "availability": {
+   "rarity": "Rare"
+  }
+ },
+ "barreleye": {
+  "sell-price": 15000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ },
+ "coelacanth": {
+  "sell-price": 15000,
+  "availability": {
+   "rarity": "Ultra-rare"
+  }
+ }
+}

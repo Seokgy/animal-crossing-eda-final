@@ -1,0 +1,2 @@
+﻿survey_rows,session_rows,unique_ids,duplicate_rows,unique_survey_rows,all_equal,all_reversed,unparsed_or_dst,duration_over_24h,clean_rows,matched_ids,in_window_rows,window_equal,window_reversed,window_increasing,window_end_before_lower,window_over_24h,window_users,users_over_336h
+6011,191498,3669,3,5975,159760,18309,366,47,191129,3661,39484,33799,3179,2506,872,13,2752,0

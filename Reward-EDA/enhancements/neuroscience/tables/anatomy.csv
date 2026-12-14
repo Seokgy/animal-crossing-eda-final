@@ -1,0 +1,9 @@
+﻿region,name,labels,x,y,z
+복측선조체 · 연구자 시드,VS seed,seed-VS_thr5,10,12,-6
+측좌핵,NAcc,"N_Acc_L,N_Acc_R",10,12,-8
+복측피개영역,VTA,"VTA_L,VTA_R",5,-21,-18
+전전두피질 일부,Middle frontal,"Frontal_Mid_2_L,Frontal_Mid_2_R",39,32,29
+안와전두피질 일부,OFC,"OFCmed_L,OFCmed_R,OFCant_L,OFCant_R,OFCpost_L,OFCpost_R,OFClat_L,OFClat_R",28,37,-19
+등쪽선조체 참고,Caudate & putamen,"Caudate_L,Caudate_R,Putamen_L,Putamen_R",23,6,5
+편도체,Amygdala,"Amygdala_L,Amygdala_R",28,-1,-19
+해마,Hippocampus,"Hippocampus_L,Hippocampus_R",29,-21,-12

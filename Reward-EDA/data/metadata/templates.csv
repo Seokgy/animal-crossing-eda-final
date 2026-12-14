@@ -1,0 +1,4 @@
+﻿file,url,sha256
+aal.tgz,https://www.gin.cnrs.fr/wp-content/uploads/AAL3v2_for_SPM12.tar.gz,63d08024303dd389671f58a6990dbdfce40c828d33af65f2d63c793e9ee5fef6
+mni.nii.gz,https://raw.githubusercontent.com/nilearn/nilearn/0.12.1/nilearn/datasets/data/mni_icbm152_t1_tal_nlin_sym_09a_converted.nii.gz,421a10e872fd6cadae7f61d358dffbcc1795a497d61ee76c5dda2503e1a1e9e6
+seed-VS_thr5.nii.gz,https://raw.githubusercontent.com/DVS-Lab/istart-socdoors/fe3a4096a8d14b619e155f1844529bbe3baa80f6/derivatives/neurovault/Fig-2_ROIs/seed-VS_thr5.nii.gz,90f92a79c2ad48730c0f91f669ff7686657dded8514c9effc67779a273e97528

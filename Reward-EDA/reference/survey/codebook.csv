@@ -1,0 +1,11 @@
+﻿source_column,validated_column,output_column,wording,valid_scale
+D28,F21,fast_goal,"In overall, how do you feel about the game? [I was fast at reaching the game's targets]",1–5
+D23,F16,boredom,"In overall, how do you feel about the game? [I felt bored]",1–5
+D24,F17,success,"In overall, how do you feel about the game? [I felt successful]",1–5
+D11,F4,fun,"In overall, how do you feel about the game? [I thought it was fun]",1–5
+D27,F20,enjoyment,"In overall, how do you feel about the game? [I enjoyed it]",1–5
+D13,F6,happiness,"In overall, how do you feel about the game? [I felt happy]",1–5
+D5,D5,play_frequency,How often do you play Animal Crossing?,1–6
+E25,E18,tree_sale,How often do you do the following activities with trees? [Selling for profit],1–4
+E28,E12,fish_bug_sale,How often do you do the following activities with fish or bugs? [Sell it for profit],1–4
+E10,E10,museum_donation,How often do you do the following activities with fish or bugs? [Donate to the museum],1–4

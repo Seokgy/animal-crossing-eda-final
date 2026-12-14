@@ -1,0 +1,40 @@
+{
+  "hashes": {
+    "data/raw/acnh/art.json": "6c8f9b1ebe8f76e9705c46260ac89c63caf5097b5c085f1258fd93d054b2029d",
+    "data/raw/acnh/bugs.json": "e43bec9043a9497648d1aeb02b46ad53b5b573852306f0708eb08270bebddf4b",
+    "data/raw/acnh/fish.json": "1a3a40cc839bcf5f8788e753a319d7fdb3722182ab6645396d5858bb113955f5",
+    "data/raw/acnh/fossils.json": "06194df6cdfa9e18e1c52d1f15569c80db93f0ade9bfeba0b760bc4d2c4a3f39",
+    "data/raw/acnh/houseware.json": "dd21ed2dd0ee40b5847ac1d39dffd9f1f549048b2efacc22230a67f732680b61",
+    "data/raw/acnh/misc.json": "a4de35fb497c310ccd9bf10b0bdb63213c2ddcaffcac975b82c53a7e47019cec",
+    "data/raw/acnh/sea.json": "9666fb9c60f0ac87c792e7b954aea4971e0f45645d15ba65c0a51326c3f0a918",
+    "data/raw/acnh/wallmounted.json": "2ca2ba378dc9d2b5ce6c9aec9b125d07289ac4494f2cbeecbfe78d9f5dfb607e",
+    "data/raw/turnips.csv": "36a84f6c6ee1e08c4791565ebd1452662a3953346d11c61ee1292a09db6abd68",
+    "data/raw/brain/map_790566.nii.gz": "0f06e7c1a713d1b572b3422b4aa77d09fb477de5522e97d99adf75462d3d2867",
+    "data/raw/brain/zstat-data.csv": "adc5c95f9a5ca2eddfdd9ebd097f3808f7bc6a71273ece81ded5bc2258aea7bc",
+    "② 동물의 숲 글로벌 이용자 행동 데이터/data_640_validated.csv": "2edb5e9baa2dd1f64f0604508f94aaac0f9dd7c352eb918e1cc0d46d67cdf44b",
+    "data/raw/society/기존 61개국 미래 보상 연구 원본.csv": "7decbf1a66030c9e25b8daa1eaf454d9475043287b58f8f12e990d423c6f56be",
+    "data/raw/옥스퍼드대학교 동물의 숲 플레이 데이터/formr.rds": "04907b21b26e2feacc84db6d98f065375f6b604da28ba226cdbe862e164567ea",
+    "data/raw/옥스퍼드대학교 동물의 숲 플레이 데이터/telem_data (since Sep 2020).txt": "e964516690a208870323a860388a00605425f68ed81cf973e770702ca1bb6815"
+  },
+  "events": "93e415b8359d3bb04a7d8d1d05c1f5de0518dfc6399d1d7c46850492b08d8849",
+  "refs": {
+    "loans.csv": "1e49de69d60e5c938b588f2239b91b13daaa60005d52c14029006ff3980ddcec",
+    "published/esa_korea_global.csv": "de04b333cdc4cf7f0dfa4163209e2a1772cc0a59603f51ab64b49d980fa4611d",
+    "published/kang_vmpfc.csv": "93bf97a092d8947b4325ae135d51599bcd84d85efeea1adae351d949f6020e29",
+    "published/nishimura_country.csv": "70fbabf64adccbc42a2e9e5789c3eb2f27600ad7096d952fa39f9234054dc6d8",
+    "society/education_published.csv": "7afaa14af14bfa58ec7e09efe082ee75a32fec246170520f00b87f9aafe03214",
+    "society/pisa_published.csv": "edf6e4dc7d76a0f4159404deb5a16e20bbf43dbeb7f2dda5de1dca10551e9548",
+    "society/svo_published_counts.csv": "b333fc8b586fdaf2cb737ac72e6df6c282577c56a86051cbfb1d30d949df8d4e",
+    "survey/codebook.csv": "1aaec68d5c84a0071957a2d0bb15fb4de9314a1f7daa41e61ab0e1cb0907cf0b",
+    "video.csv": "adc1e1e25a7fa53715d6aad199544e8a67e633178cafa2ec6242bf0645c77284"
+  },
+  "rda": "9847f0f2ed96e809980f4b9ff7e221cdaedd22d30c7eaac82dacc5de37e92361",
+  "map": {
+    "id": 790566,
+    "file": "http://neurovault.org/media/images/13364/thresh_zstat1_model-1_socialdoors_act_cnum-3_cname-decision.nii.gz",
+    "name": "Thresh zstat: Social (Decision > Baseline) > Monetary (Decision > Baseline) (Fig. 2)",
+    "is_thresholded": true,
+    "number_of_subjects": 44
+  },
+  "t1": "2a814da50173599a857d96246dc057d548072bd6dffa499f75724dbad20792b1"
+}

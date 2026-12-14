@@ -1,0 +1,5 @@
+﻿country,income,gain,loss,n,p_published,source
+대한민국,상대,0.27,-0.31,11,0.015,"Kang et al. (2013), Results, Fig. 4, published vmPFC parameter estimates; not raw fMRI"
+대한민국,절대,0.18,0.32,11,0.449,"Kang et al. (2013), Results, Fig. 4, published vmPFC parameter estimates; not raw fMRI"
+미국,상대,0.06,0.14,11,0.71,"Kang et al. (2013), Results, Fig. 4, published vmPFC parameter estimates; not raw fMRI"
+미국,절대,0.69,-0.48,11,0.001,"Kang et al. (2013), Results, Fig. 4, published vmPFC parameter estimates; not raw fMRI"

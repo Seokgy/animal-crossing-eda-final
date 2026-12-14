@@ -1,0 +1,51 @@
+﻿ID,제출 경로,등급,자료구분,행수 또는 파일수,bytes,sha256
+C1,data/game_behavior/nishimura_country.csv,C,공표 집계 입력,5,746,70fbabf64adccbc42a2e9e5789c3eb2f27600ad7096d952fa39f9234054dc6d8
+C2,data/game_behavior/esa_korea_global.csv,C,공표 집계 입력,11,1672,de04b333cdc4cf7f0dfa4163209e2a1772cc0a59603f51ab64b49d980fa4611d
+G3,data/game_economy/loans.csv,B,공시 금액 전사,7,671,1e49de69d60e5c938b588f2239b91b13daaa60005d52c14029006ff3980ddcec
+S1,data/game_behavior/codebook.csv,B,설문 변수 대응표,10,1006,1aaec68d5c84a0071957a2d0bb15fb4de9314a1f7daa41e61ab0e1cb0907cf0b
+N4,data/cultural_neuroscience/kang_vmpfc.csv,C,공표 집계 입력,4,550,93bf97a092d8947b4325ae135d51599bcd84d85efeea1adae351d949f6020e29
+P1,data/society/pisa_published.csv,C,공표 집계 입력,8,1467,edf6e4dc7d76a0f4159404deb5a16e20bbf43dbeb7f2dda5de1dca10551e9548
+P2,data/society/svo_published_counts.csv,C,공표 집계 입력,2,216,b333fc8b586fdaf2cb737ac72e6df6c282577c56a86051cbfb1d30d949df8d4e
+P3,data/society/education_published.csv,C,공표 집계 입력,2,333,7afaa14af14bfa58ec7e09efe082ee75a32fec246170520f00b87f9aafe03214
+V1,data/video/video.csv,B,팀 기록과 링크 · 화면 미검증,10,1212,adc1e1e25a7fa53715d6aad199544e8a67e633178cafa2ec6242bf0645c77284
+N3,data/neuroscience/map_790566.nii.gz,A,원본 집단 통계지도 · 개인 MRI 아님,1,21241,0f06e7c1a713d1b572b3422b4aa77d09fb477de5522e97d99adf75462d3d2867
+N3,data/neuroscience/map_790566.json,B,기존 대비 조건 메타데이터,1,279,40c11addb8088378532b71806965f8b18ff28ad040379fd9ead93ead3a538a23
+G1,data/game_economy/item_price_fields.csv,B,JSON 분석 필드 추출 · 대사·미디어 제외,5605,178449,a505572feb303ad6e2983de57c8a1c7eb73662fc7bf76fec2957e9cb9f0a3b08
+G1,data/processed/01_game_items.csv,B,기존 품목별 전처리표,1458,71738,92b43943de269a18dfc75ebe36a9f021b9207f707753b73ff3f8c995056858ce
+G1,data/game_economy/01_item_audit.csv,C,기존 집계표,8,201,2a8dd6166cc0d16f204f87bec5a070223b68ae38bc54c1408fea9d2a83b9ac10
+G1,data/game_economy/02_price_by_kind.csv,C,기존 집계표,8,257,800afe60f5da3682449e85d322f4585330ba9a0374b039b281bd45e95d7bcc8c
+G1,data/game_economy/03_price_by_rarity.csv,C,기존 집계표,8,230,2d5a4894d01407c4191c0056dbba6d0d7094f297eb28c53edd1e21eaf9373801
+G3,data/game_economy/05_loans.csv,C,기존 집계표,7,671,1e49de69d60e5c938b588f2239b91b13daaa60005d52c14029006ff3980ddcec
+S1,data/game_behavior/05_survey_describe.csv,C,기존 집계표,10,545,b94923992ee4867ea66692a2887a0b7a9a87ab0db17affb0cae243cff069e703
+S1,data/game_behavior/06_survey_responses.csv,C,기존 집계표,48,824,7088c76143f481e6e9efc7d959f61629005138f7cceae7bf1578bcc0e5c2c628
+S1,data/game_behavior/07_fast_goal_correlations.csv,C,기존 집계표,6,338,eacd810e2d9d7e1fe838b9bef7f3466294281f4d4f221dc53348b52ed020e6a6
+S1,data/game_behavior/15_fun_enjoyment_crosstab.csv,C,기존 집계표,5,94,d19ebb286ac8c88b2906de3bdc420883ec07406f42b68f883e923e1014976fd7
+S1,data/game_behavior/16_psych_correlations.csv,C,기존 집계표,3,139,1e630c4a14c1bb9529f5019aea5a1432e2ed9ba8b1d2ef378c224e10afdb1176
+S1,data/game_behavior/17_fun_enjoyment_comparison.csv,C,기존 집계표,3,94,8f3b495e92b1ca7f395e259c13a16cc3a69cdd5f502bb1ae543c625a1a45aecc
+N3,data/neuroscience/18_brain_map.csv,C,기존 집계표,1,188,a7aa403e2a5031850782fe6fefaf2a3c86f1aff78075d64d1a1e171244a56ce9
+D1,data/future_reward/23_korea_vs_rest_discount.csv,C,기존 집계표,2,202,1511fecd14be28162d079511d12eea858863d2e42518315fcd159327bf08b167
+P2,data/society/27_svo_country_counts.csv,C,기존 집계표,2,554,292559ab0b6649207618c549dfd495035c3389000534112dd56edaf4e7f38042
+O1,data/oxford/01_quality.csv,C,기존 집계표,1,378,a785cd6ae7175c6c44cb81ec1c4592dd7dc8944b9ad78fbee00185802fb2f497
+O1,data/oxford/01_time_psych.csv,C,기존 집계표,9,947,688282e3fcfe57599473a5ad1bbedb28a0819e6f376c1734de37023048c2d845
+S1,data/game_behavior/02_agreement.csv,C,기존 집계표,1,135,a2a935c68b6cffdcce66365f5ce5717d9a4e19879e33a3e854dbddb3d6d2cbf4
+S1,data/game_behavior/02_difference.csv,C,기존 집계표,2,173,54df17097a5b1940736d431bded999ad3286eb3c570066a08e88ada2676693c8
+S1,data/game_behavior/02_distribution.csv,C,기존 집계표,5,176,4b9c54170f9c104518feaeb7ec050fe2170148d7b7d5ee4ebe5b3b5a6db64f9e
+S1,data/game_behavior/02_goal.csv,C,기존 집계표,11,1010,411111c623b6562200a5d55d88cd5a5ade33f8db3c553294241be8a891a49e8c
+D1,data/future_reward/03_anomalies.csv,C,기존 집계표,10,482,b09b7c3943d2cadd9d34caf7f15e0eb468af3bfb64cc52409764dbfed26fad14
+D1,data/future_reward/03_bootstrap.csv,C,기존 집계표,3,453,0a9b635eee793f6cd0ea425fca83eecae67ad4f23efe4730958569d6d31d2529
+D1,data/future_reward/03_model.csv,C,기존 집계표,15,1716,336113db3fd28869e4632915520f297f39d1131da6bc884dd2f310728b195eab
+D1,data/future_reward/03_quality.csv,C,기존 집계표,1,125,357289e7d6020e565f1a9df270daec27bf0484b6c1a1f7464046b1f0bc2b2971
+O1,data/oxford/flow.csv,C,기존 집계표,6,187,88a99587ba2b1e528a4218a7492a99bc2438b1e0edbfdbbe9f0254087f479e07
+O1,data/oxford/play_deciles.csv,C,기존 집계표,30,1748,b741e1f927d4fbd88f65753e36b53f4c91a69f0272f90d5120833b5915be93f3
+O1,data/oxford/play_hours.csv,C,기존 집계표,9,181,11d64f864b8b90329f7c03f9099a55a85213454082187f9a0463f97d240cc042
+D1,data/future_reward/country_summaries.csv,C,기존 집계표,61,3029,028ae217a7bb9a35aa36ce6d8b09751f19494cdd969cb85d855474de56fd2386
+S1,data/game_behavior/success_happiness.csv,C,기존 집계표,1,132,9737b106658925b6e99a9e8fc82ada40dfc00a5907adb0de5cd3c46f0303b0e6
+G1,data/game_economy/item_quartiles.csv,C,기존 집계표,8,306,925bbf84bab8a99490e1cd30ed63d1e6a1281fcde7bbcea1d84708046d2fd225
+G2,data/game_economy/turnip_scenarios.csv,C,기존 집계표,9,611,1e8598d109a3bae7008e39ad683afd7c03be860d11ccc89ab5c8b3b9032e9f57
+N1+N2,data/neuroscience/paired.csv,C,기존 집계표,4,544,ab9f93cd57d9485392d0c6f742cfb91b2f4be621014acaea48ac525c214dfc17
+N5,data/neuroscience/brain_behavior.csv,C,기존 집계표,2,267,3ab428cc2c229dd65397376ef9fd37e63a367a2f8baf8f8bf7b153af0327b1f3
+N3+A1,data/neuroscience/atlas_overlap.csv,C,기존 집계표,55,1655,619d55786d9c65c67f2ce915f2bc1991b7c1e25f8b23f5688ecdd2230fa93fa9
+A1+A2+A3,data/neuroscience/anatomy.csv,C,기존 집계표,8,592,128447b3b3afedf4320a0bcd51cea011b4ab6a87d18fc952f5573b55ebae7ecb
+N3+A1+A2+A3,data/neuroscience/geometry.json,C,기존 집계표,1,5654,2eb8278153807ea558a4799bb89b37bbe4a56fc819b60e349df84b63f829f82b
+A1+A2+A3,data/metadata/templates.csv,D,공식 위치와 검증 해시,3,605,d23517a83bf0d843438ae3b51266249ba6a738642f3a0e702e12238a4b6e63e0
+ALL,data/processed/FINAL_VERIFIED_RESULTS.csv,C,최종 지표 157행,157,92971,1093f83d0ba66acb2c851b6347f18682ef5642d015a9f8ff958a715de3ab2223

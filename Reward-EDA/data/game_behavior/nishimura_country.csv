@@ -1,0 +1,6 @@
+﻿country,n,restriction_mean,restriction_sd,competition_approx,recreation_approx,source
+대한민국,72,2.63,1.29,2.6,4.0,"Nishimura (2023), Table 3/4 (exact printed), Fig 1 (approximate read to 0.1; not participant data)"
+일본,79,2.43,1.42,1.8,4.5,"Nishimura (2023), Table 3/4 (exact printed), Fig 1 (approximate read to 0.1; not participant data)"
+프랑스,95,2.37,1.47,1.7,4.7,"Nishimura (2023), Table 3/4 (exact printed), Fig 1 (approximate read to 0.1; not participant data)"
+영국,133,2.67,1.53,1.7,4.7,"Nishimura (2023), Table 3/4 (exact printed), Fig 1 (approximate read to 0.1; not participant data)"
+미국,1058,2.65,1.49,1.6,4.7,"Nishimura (2023), Table 3/4 (exact printed), Fig 1 (approximate read to 0.1; not participant data)"
